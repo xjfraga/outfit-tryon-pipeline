@@ -1,0 +1,23 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Temp files
+*.tmp
+*.log
+
+# ── Skill 工作产物（含真人照片与视频，切勿提交）──
+# 使用本 Skill 时在项目目录下生成的落盘目录，里面是人物基准照与成片，
+# 属于个人素材，不要上传到任何仓库：
+01_原图基准/
+02_角色卡/
+03_平铺白底图/
+04_上身效果初版/
+05_上身效果精修/
+06_跳舞视频/
+manifest.md
