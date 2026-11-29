@@ -1,4 +1,21 @@
-# 换装试穿出片流水线 · outfit-tryon-pipeline
+# outfit-tryon-pipeline — AI Outfit Try-On & Dance Video Pipeline (Agent Skill)
+
+![demo](demo.png)
+
+> **Send one portrait photo → get a locked-identity try-on image. Send a clothing photo → get a clean product shot. Pick a trending beat → get a finished outfit dance video.**
+> Identity is anchored on the *original photo* at every single step — never on a generated image. That one rule is why the faces don't drift.
+
+An agent skill (plain Markdown, agent-agnostic) that walks any AI agent through a guided, confirm-each-step workflow:
+
+- **Portrait in** → photoreal 3-view character sheet (front / side / back + expression close-ups) as a pose aid
+- **Clothing photo in** → clean e-commerce flat-lay product shot, then a face-locked try-on render
+- **Video** → the agent finds trending Douyin beat-sync references (last 30 days, top-liked), you pick one, it generates the outfit video from the approved try-on still
+- **Hard rule**: face, head, hairstyle and body features are preserved natively — only clothes and scene change. No makeup filters, no skin smoothing, no age shifting
+- **Quality gates**: every output is compared side-by-side against the *original photo* before it can be used downstream; video frames are checked against the original photo too, not just the first frame
+
+Works with Codex, Claude, DeepSeek-class agents, WorkBuddy — anything that can read Markdown instructions and call image/video tools. Full documentation in Chinese below.
+
+---
 
 > An agent skill that turns one portrait photo + clothing photos into locked-identity try-on images and beat-synced outfit videos, with the original photo as the only identity anchor at every step.
 
